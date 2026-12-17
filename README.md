@@ -2,8 +2,6 @@
 
 An [Alfred](https://www.alfredapp.com/) workflow to search and open any Apple Reminders list—including lists nested inside folder groups—or task directly in **Reminders.app**.
 
-![Alfred searching Reminders lists](images/screenshot-alfred.png)
-
 ## Usage
 
 ### Open a List (`rlist`)
@@ -47,3 +45,4 @@ Open **Configure Workflow** in Alfred Preferences to customize the trigger keywo
 
 * Created by [ronmolenda](https://github.com/ronmolenda)
 * Workflow scripts, packaging, and documentation generated with assistance from Google's AI assistant (Gemini)
+* Debugging by Claude

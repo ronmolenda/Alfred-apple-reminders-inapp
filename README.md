@@ -15,8 +15,6 @@ Type `rtask` in Alfred to search incomplete and completed tasks across all lists
 * `↩`: Open the selected task directly in **Reminders.app**.
 * `⌘↩`: Open the task's parent list in **Reminders.app**.
 
-![Selected list or task opened in Reminders.app](images/screenshot-reminders.png)
-
 ## Configuration
 
 Open **Configure Workflow** in Alfred Preferences to customize the trigger keywords:
